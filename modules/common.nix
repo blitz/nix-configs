@@ -1,5 +1,6 @@
 {
   inputs,
+  options,
   config,
   pkgs,
   lib,
@@ -48,37 +49,44 @@ in
 
     blitz.quiet-boot.enable = isClient;
 
-    nix = {
-      gc = {
-        automatic = true;
-        dates = lib.mkDefault "monthly";
-      };
+    nix = lib.mkMerge [
+      {
+        gc = {
+          automatic = true;
+          dates = lib.mkDefault "monthly";
+        };
 
-      settings = {
-        trusted-users = [
-          "root"
-          "julian"
-        ];
+        optimise.automatic = true;
 
-        # Does this have performance impact?
-        auto-optimise-store = true;
+        settings = {
+          trusted-users = [
+            "root"
+            "julian"
+          ];
 
-        experimental-features = [
-          "nix-command"
-          "flakes"
-        ];
-      };
+          # Does this have performance impact?
+          auto-optimise-store = true;
 
-      daemonCPUSchedPolicy = "idle";
+          experimental-features = [
+            "nix-command"
+            "flakes"
+          ];
+        };
 
-      extraOptions = ''
-        # See https://jackson.dev/post/nix-reasonable-defaults/
-        connect-timeout = 5
-        log-lines = 25
-        warn-dirty = false
-        fallback = true
-      '';
-    };
+        daemonCPUSchedPolicy = "idle";
+
+        extraOptions = ''
+          # See https://jackson.dev/post/nix-reasonable-defaults/
+          connect-timeout = 5
+          log-lines = 25
+          warn-dirty = false
+          fallback = true
+        '';
+      }
+      (lib.optionalAttrs (options.nix ? buildLogRetention) {
+        buildLogRetention = "3d";
+      })
+    ];
 
     # Working around: https://discourse.nixos.org/t/run0-not-working-right/62772/4
     security.pam.services.systemd-run0 = { };
@@ -105,7 +113,6 @@ in
           };
         };
 
-    nix.optimise.automatic = true;
     boot.loader.systemd-boot.configurationLimit = 5;
     boot.loader.grub.configurationLimit = 3;
 
