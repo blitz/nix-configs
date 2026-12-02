@@ -31,12 +31,12 @@
   blitz.common.system-role = "client";
   blitz.docker-compose.enable = true;
 
-  services.rspamd = {
-    enable = true;
-    workers.normal.bindSockets = [
-      "localhost:6666"
-    ];
-  };
+  # services.rspamd = {
+  #   enable = true;
+  #   workers.normal.bindSockets = [
+  #     "localhost:6666"
+  #   ];
+  # };
 
   fileSystems."/".options = [
     "rw"
