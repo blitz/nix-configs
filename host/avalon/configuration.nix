@@ -29,6 +29,7 @@
   ];
 
   blitz.common.system-role = "client";
+  blitz.docker-compose.enable = true;
 
   services.rspamd = {
     enable = true;

@@ -34,6 +34,7 @@
 
   blitz.common.system-role = "client";
   blitz.amdgpu.hwVideoEncoding = true;
+  blitz.docker-compose.enable = true;
 
   systemd.network.enable = true;
   systemd.network.wait-online.enable = false;

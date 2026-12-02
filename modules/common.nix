@@ -18,6 +18,7 @@ in
     ./celler-client.nix
     ./deploy.nix
     ./quiet-boot.nix
+    ./docker-compose.nix
   ];
 
   options = {
