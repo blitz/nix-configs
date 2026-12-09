@@ -80,9 +80,9 @@
     "cyberus-linux": {
       "locked": {
         "lastModified": 315532800,
-        "narHash": "sha256-NVZ0O+D3P39lX4M60YmuShUvr30GZ829dUi5OK08MvM=",
+        "narHash": "sha256-fX5JvM3dIQM3B4d98GPSi6aGDSlRmcCgOuEfkWUXgzk=",
         "type": "tarball",
-        "url": "https://channels.cyberus-linux.com/permanent/ctrlos-e6633d42dc6a28f18cc569720c23a89fdd06da49.tar.xz"
+        "url": "https://channels.cyberus-linux.com/permanent/ctrlos-3f0f1c6824fa00038b85c83cb6b9b09b8359d11d.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -408,11 +408,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795583346,
-        "narHash": "sha256-dY8fTC4i2d/nGWt4G1fh1xoP9/3zocx08XrrwBKob0g=",
+        "lastModified": 1796731927,
+        "narHash": "sha256-/6bLu3hzfo2NdWC/zdcfJ4PEfJOpOm6k1Y+cRMZGLLY=",
         "owner": "hercules-ci",
         "repo": "hercules-ci-agent",
-        "rev": "22c1556696eea5b61b3c42370f63915994fbd5e6",
+        "rev": "2ec698e437f08f82b9f2ce63bcf07581cd612c6d",
         "type": "github"
       },
       "original": {
@@ -449,11 +449,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796619730,
-        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "type": "github"
       },
       "original": {
