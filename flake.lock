@@ -34,11 +34,11 @@
         "nixpkgs-stable": "nixpkgs-stable"
       },
       "locked": {
-        "lastModified": 1797118729,
-        "narHash": "sha256-/f0C9GPhNloDiHdGBzmrDrtvIyRV+UvJGavUugYPyfw=",
+        "lastModified": 1797549308,
+        "narHash": "sha256-zIuGPJcB/jpB24T6sDqKW3GvaWaC2wNf09LhRgIemcM=",
         "owner": "celler-cache",
         "repo": "celler",
-        "rev": "1c42bb164a4f06b277be0579b1e77d548ae261b1",
+        "rev": "55d34a93b33fde7077003acd481d41a831acf161",
         "type": "github"
       },
       "original": {
@@ -80,9 +80,9 @@
     "cyberus-linux": {
       "locked": {
         "lastModified": 315532800,
-        "narHash": "sha256-cZd/t2740eX4oBRHuZizC1VzDK2slb5u/MDlO5Z/igk=",
+        "narHash": "sha256-Tg1on1KA+suMyfGHmdZ/t15fRoBXlGvtuPQx29k6cpA=",
         "type": "tarball",
-        "url": "https://channels.cyberus-linux.com/permanent/ctrlos-3c38504569837fd979c236efd1ed5f0aa1157d4f.tar.xz"
+        "url": "https://channels.cyberus-linux.com/permanent/ctrlos-4ed26f0cb7487b0b23dc015b82168647b494a70f.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -120,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797255597,
-        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
+        "lastModified": 1797487853,
+        "narHash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
+        "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1797386717,
-        "narHash": "sha256-2mOv+iADHthGudua47k93zLVeMyb23pFHTNLpfVqjp8=",
+        "lastModified": 1797511324,
+        "narHash": "sha256-Fr6SIBi9wFWXQQyuuZhwBDgC2AM4iIvbANyMtkPq9/U=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "2c8aa5a4973099bf80e8664a6203ac5f35341036",
+        "rev": "921b377ea827e224bf2b590aabcd2c13fca0e744",
         "type": "github"
       },
       "original": {
@@ -576,11 +576,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz?lastModified=1797333387&rev=0e38b80e89954d74990f056730ca713b6d95cdd6"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
       },
       "original": {
         "type": "tarball",
@@ -653,11 +653,11 @@
     "rust-analyzer-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797370752,
-        "narHash": "sha256-z7Fy0FgwdMUGjGSeqtLs2vfsPejN8g3BAXjyQxoo3I8=",
+        "lastModified": 1797430188,
+        "narHash": "sha256-Vc+1lraRy+kqYo87BcTCQE7aHWGKBHsFIRex/DZ910o=",
         "owner": "rust-lang",
         "repo": "rust-analyzer",
-        "rev": "9c5e241101c9cabcb764212cab37d56a7dae2ff8",
+        "rev": "db130ae0da07ba15026514812b6110f71eeb2b2b",
         "type": "github"
       },
       "original": {
