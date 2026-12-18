@@ -34,7 +34,7 @@
     };
   };
 
-  boot.initrd.systemd.emergencyAccess = "$y$j9T$A2U8SmdosL3CNAuUH1lpJ/$0CXHTyO5gDCaXMTnqEHC.iD4W4ryD3zky68f8IG80EB";
+  boot.initrd.systemd.emergencyAccess = "$y$j9T$xt2Bhc9Pf6Uwn2yze7PAf0$CDRvdWTRn9DEC.dWVXegDV8oG9JEICkD.BE1Iki55Y7";
   systemd.enableEmergencyMode = true;
 
   boot.kernelPatches = [

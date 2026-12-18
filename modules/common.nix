@@ -235,7 +235,7 @@ in
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICeIiTyh7jJD9x8N64kgUGDgeo3F96i5Av3tHvwePHq5 julian@babylon"
       ];
 
-      hashedPassword = "$y$j9T$VGK2II0lRvSlT7mwCeSvV.$mbZxFJ7d1/N363XAOooH.gwaaq9upOV4QJFElpDSMCD";
+      hashedPassword = "$y$j9T$rADTEFgua.l3iWdoVN4JY0$eGf/fVGXSJOjP1HEz18fWWKVhCGXpxAKBDHKIdkvba7";
     };
   };
 }
